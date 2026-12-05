@@ -7,6 +7,8 @@
       </div>
 
       <p class="text-body-1 mb-4 text-color">
+        <strong> CV Desactualizado, Disculpe, se actualizara pronto.</strong>
+        <br />
         Este portfolio sigue afinando detalles y agregando contenido. Si encuentras algo que no
         funciona o tienes sugerencias, <strong>¡no dudes en contactarme!</strong>
       </p>

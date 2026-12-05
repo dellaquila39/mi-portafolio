@@ -5,7 +5,7 @@
         <!-- descarga cv -->
         <v-col cols="auto">
           <a
-            href="Agustin-DellAquila-CV.pdf.pdf"
+            href="AgustinDellAquilaCV.pdf"
             target="_blank"
             rel="noopener"
             class="download-button"

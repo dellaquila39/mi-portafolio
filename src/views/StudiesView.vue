@@ -274,6 +274,24 @@ const educationData = [
         grade: null,
         status: 'completed',
       },
+      {
+        name: 'Sistemas operativos',
+        date: '2026-08-',
+        grade: 10,
+        status: 'promoted',
+      },
+      {
+        name: 'Introducción a la programación y algoritmos',
+        date: '2026-08-',
+        grade: 9,
+        status: 'promoted',
+      },
+      {
+        name: 'Taller de formulación y desarrollo de proyectos sociocomunitarios',
+        date: '2026-08-',
+        grade: 10,
+        status: 'promoted',
+      }
     ],
   },
 ]

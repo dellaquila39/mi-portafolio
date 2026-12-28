@@ -226,7 +226,7 @@
               color="primary"
               block
               append-icon="mdi-arrow-right"
-              href="https://github.com/dellaquila39/Balsamo.Bbs"
+              href="https://balsamobss.netlify.app/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Visitar Lading Page para creadora UGC."
